@@ -1,4 +1,4 @@
-This is the implementation of the article: "**Enhancing Global Context by Building Multi-modal Long-range Dependencies for RGB-thermal Semantic Segmentation**".
+This is the implementation of the article: "**DSMNet: Dual-Stream Mamba with Global Context Encoding and Frequency-Domain Detail Compensation for RGB-T Segmentation**".
 
 To train: python train_our.py
 
